@@ -1,1 +1,1 @@
-<p align="center">Creada por Ing. Jorge Chávez © PROTECO 2019</p>
+<p align="center">Creada por Ing. Jorge Chávez  para © PROTECO 2019</p>
